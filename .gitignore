@@ -1,0 +1,28 @@
+# Environment variables (NEVER commit)
+.env
+.env.*
+*.env
+
+# Build output
+scanimal-api
+/bin/
+/build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Credentials
+credentials/
+*.pem
+*.key
+service-account*.json
